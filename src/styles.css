@@ -1,0 +1,85 @@
+/* Estilos generales */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Fondo general */
+body {
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+/* Enlaces */
+a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #ffcc00;
+}
+
+/* Navbar */
+nav {
+  background-color: #222;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 25px;
+  color: white;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+nav li {
+  font-size: 1rem;
+}
+
+/* Logo */
+nav div {
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+/* Contenedor principal */
+div {
+  text-align: center;
+}
+
+/* ItemListContainer */
+h2 {
+  margin-top: 50px;
+  font-size: 2rem;
+  color: #333;
+}
+
+p {
+  margin-top: 15px;
+  font-size: 1.1rem;
+  color: #555;
+}
+
+/* Carrito */
+.cart-widget {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.cart-widget span {
+  margin-left: 5px;
+  background-color: #ff4d4d;
+  border-radius: 50%;
+  color: white;
+  font-size: 0.8rem;
+  padding: 4px 7px;
+}
